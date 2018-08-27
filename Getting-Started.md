@@ -26,7 +26,7 @@ Be sure to run the following commands from you project directory after it is cre
 $ npm install
 $ npm run serve
 ```
- 
+ ---
 
 ## Installation
 
@@ -37,7 +37,7 @@ $ npm run serve
     npm install --save vuex
     npm install --save vuetify
   ```
---
+---
 ## Store.js
 
 >  If you already have a Vuex Store in your project, skip this section and see the [Main.js](https://github.com/EikosPartners/jscatalyst/wiki/Getting-Started#mainjs) section. 
@@ -55,7 +55,7 @@ export const store = new Vuex.Store({});
 This instantiates a store to manage state within your project. This is essential to using JSCatalyst as some components require access to store to communicate with other JSCatalyst elements. The store will be an essential part of the [Main.js](https://github.com/EikosPartners/jscatalyst/wiki/Getting-Started#mainjs) section of this guide. 
 
 
---
+---
 ## Main.js
 
 
