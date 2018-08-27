@@ -1,5 +1,13 @@
+![](https://github.com/EikosPartners/jscatalyst/blob/master/static/ep-logo-black.png)
+# JS Catalyst
 
-# JSCatalyst
+
+[![Build Status](https://travis-ci.org/EikosPartners/jscatalyst.svg?branch=master)](https://travis-ci.org/EikosPartners/jscatalyst)
+[![DeepScan grade](https://deepscan.io/api/projects/2298/branches/13338/badge/grade.svg)](https://deepscan.io/dashboard#view=project&pid=2298&bid=13338)
+[![Coverage Status](https://coveralls.io/repos/github/EikosPartners/jscatalyst/badge.svg?branch=master)](https://coveralls.io/github/EikosPartners/jscatalyst?branch=master)
+
+
+> An open source Vue component toolkit to quickly build realtime dashboards and allow for instant sharing of dashboards and charts
 
 ## A UI Developer's Guide
 
