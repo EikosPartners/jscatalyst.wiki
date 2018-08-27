@@ -69,21 +69,21 @@ bulletChartData = [
 ];
 ```
 
-##### _**datModel**_ Object Keys
+##### _**dataModel**_ Object Keys
 
-- `title`
+- **title**
 
   ##### Type: _String_
 
   The text rendered as the title of this data set.
 
-- `subtitle`
+- **subtitle**
 
   ##### Type: _String_
 
   The text rendered as the subtitle of this data set.
 
-- `ranges`
+- **ranges**
 
   ##### Type: _Array_
 
@@ -94,19 +94,19 @@ bulletChartData = [
 
   The final value will also reflect the right boudary of the chart.
 
-- `measures`
+- **measures**
 
   ##### Type: _Array_
 
   Takes and array of 1 or 2 _Numbers_. These represent the actual values of the chart. Represented by a horizontal bar at the center of the chart.
 
-- `markers`
+- **markers**
 
   ##### Type: _Array_
 
   Takes and array of 1 or more _Numbers_. Renders vertical line markers at the specified values on the chart.
 
-#### _`isStock`_
+#### _**isStock**_
 
 Type: _Boolean_
 
@@ -114,12 +114,6 @@ Used to vizualize live stock, default false.
 
 -- **Currently no obvious fucntion** --
 
-## `Developer Notes`:
-
-- No obvious function of isStock. isStock gives error "Expecting boolean recieved string. isStock='True'"
-
-- Add images
-
-##### [<--- Back to Table of Contents](#table-of-contents)
+##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#sections)
 
 ---
