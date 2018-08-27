@@ -51,7 +51,7 @@ export default{
 
 ### Properties
 
-#### _*dataModel**_
+#### _**dataModel**_
 
 Type: _Array_
 
