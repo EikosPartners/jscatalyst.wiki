@@ -4,7 +4,11 @@
 ### Sections:
 
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#properties)
-  - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#data-model)
+  - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#datamodel)
+  - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#xaxislabel)
+  - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#yaxislabel)
+
+
 ```html
 <template>
   <div>
