@@ -1,3 +1,6 @@
+<span>
+  <img style='float:left' width='70' height='70' src='static/ep-logo-black.png' />
+</span>
 # JSCatalyst
 
 ## A UI Developer's Guide
