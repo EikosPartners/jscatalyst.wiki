@@ -64,46 +64,46 @@ bubbleChartData = [
 
 #### _**dataModel**_ Object Keys
 
-- `x`
+- **x**
 
   - Type: _Number_
   - Value of the X-coordinate.
 
-- `y`
+- **y**
 
   - Type: _Number_
   - Value of the Y-coordinate.
 
-- `value`
+- **value**
 
   - Type: _Number_
   - Magnitude of the data point and diameter of the "bubble".
 
-- `label`
+- **label**
   - Type: _String_
   - Title of the data point. Rendered in a pop-up box that appears when hovering over a bubble.
 
-#### _`xaxisLabel`_
+#### _**xaxisLabel**_
 
 Type: _String_
 
-The `xaxisLabel` property sets the X-axis label rendered below the X-axis.
+The _xaxisLabel_ property sets the X-axis label rendered below the X-axis.
 
-#### _`yaxisLabel`_
+#### _**yaxisLabel**_
 
 Type: _String_
 
-The `yaxisLabel` property sets the Y-axis label rendered below the Y-axis.
+The _yaxisLabel_ property sets the Y-axis label rendered below the Y-axis.
 
-#### _`isTime`_
+#### _**isTime**_
 
 Type: _Boolean_
 
-#### _`type`_
+#### _**type**_
 
-Type : _String_
+Type: _String_
 
-#### _`currentCategories`_
+#### _**currentCategories**_
 
 Type: _Array_
 
