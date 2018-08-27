@@ -7,3 +7,4 @@
 
 - [D3 Chart Documentation](https://github.com/EikosPartners/jscatalyst/wiki/D3-Chart-Documentation)
    - [Universal Chart Properties](https://github.com/EikosPartners/jscatalyst/wiki/D3-Chart-Documentation#universal-chart-properties)
+   - [Bar Chart](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart)
