@@ -1,21 +1,26 @@
 # D3 Chart Documentation 
 
-## Universal JSCatalyst D3 Chart Attributes
+## Universal Chart Properties
 
 The following properties exist in each JSCatalyst chart:
 
-- _`propID`_ -- String
+- _**propID**_ 
+    
+  Type: _String_
 
-  - The html element 'id' in the DOM.
-  - Default: A generic identifier like 'container-barchart'
+  The html element 'id' in the DOM.
 
-- _`title`_ -- String
+  Default: A generic identifier like 'container-barchart'
 
-  - Text rendered as the title of the chart
+- _**title**_ 
+
+  Type: _String_
+
+  Text rendered as the title of the chart
 
 ---
 
-## D3BarChart
+## Bar Chart
 
 ```html
 <template>
