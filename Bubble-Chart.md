@@ -5,7 +5,9 @@
 - [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#sample)
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#datamodel)
-   - [keys](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#datamodel-object-keys)
+      - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#datamodel-object-keys)
+   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#xaxislabel)
+   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#yaxislabel)
 ### Sample
 
 ```html
