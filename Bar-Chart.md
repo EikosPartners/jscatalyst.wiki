@@ -1,7 +1,9 @@
 
 ## Bar Chart
 
+### Sections:
 
+- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#properties)
 
 ```html
 <template>
