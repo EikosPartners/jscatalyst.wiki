@@ -4,7 +4,7 @@
 ### Sections:
 
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#properties)
-
+  - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#data-model)
 ```html
 <template>
   <div>
@@ -39,7 +39,7 @@ export default{
 
 ### Properties
 
-#### _`dataModel`_
+#### _**dataModel**_
 
 Type: _Array_
 
@@ -59,20 +59,19 @@ barChartData = [
 ];
 ```
 
-#### _`xaxisLabel`_
+#### _**xaxisLabel**_
 
 Type: _String_
 
 The `xaxisLabel` property sets the X-axis label rendered below the X-axis.
 
-#### _`yaxisLabel`_
+#### _**yaxisLabel**_
 
 Type: _String_
 
 The `yaxisLabel` property sets the Y-axis label rendered below the Y-axis.
 
-## `Developer Notes`:
 
-##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/d3-chart-documentation)
+##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Bar-Chart#sections)
 
 ---
