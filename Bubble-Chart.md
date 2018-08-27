@@ -66,22 +66,27 @@ bubbleChartData = [
 
 - **x**
 
-  - Type: _Number_
-  - Value of the X-coordinate.
+  Type: _Number_
+
+  Value of the X-coordinate.
 
 - **y**
 
-  - Type: _Number_
-  - Value of the Y-coordinate.
+  Type: _Number_
+
+  Value of the Y-coordinate.
 
 - **value**
 
-  - Type: _Number_
-  - Magnitude of the data point and diameter of the "bubble".
+  Type: _Number_
+
+  Magnitude of the data point and diameter of the "bubble".
 
 - **label**
-  - Type: _String_
-  - Title of the data point. Rendered in a pop-up box that appears when hovering over a bubble.
+
+  Type: _String_
+
+  Title of the data point. Rendered in a pop-up box that appears when hovering over a bubble.
 
 #### _**xaxisLabel**_
 
