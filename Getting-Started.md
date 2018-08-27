@@ -57,3 +57,54 @@ This instantiates a store to manage state within your project. This is essential
 
 --
 ## Main.js
+
+
+Incorporate the following code into your _main.js_ file:
+
+```js
+import Vue from "vue";
+import App from "./App.vue";
+import Vuetify from "vuetify";
+import { store } from "./store";
+
+import "jscatalyst/dist/jscatalyst.min.css";
+import { ThemePlugin } from "jscatalyst";
+
+Vue.use(Vuetify);
+Vue.use(ThemePlugin, {
+  store,
+  themes: ["Blue", "Pink", "Green", "Brown", "Red", "Grey"]
+});
+
+new Vue({
+  el: "#app",
+  store,
+  render: h => h(App)
+});
+```
+There are a few important elements of the main.js file of which you should taker note. 
+First, be sure to import your store from the store.js (or equivalent) file in your project. Additionally, note that we imported two additional JSCatalyst features: 
+
+```js
+import "jscatalyst/dist/jscatalyst.min.css";
+import { ThemePlugin } from "jscatalyst";
+```
+
+The .css file provides your project with the means to style JSCatalyst elements and properly render all of its charts and graphs. The **ThemePlugin** provides JSCatalyst components with the ability to change between dark and light rendering and alter the base color used in each graph. These colors are specified here: 
+
+```js
+Vue.use(ThemePlugin, {
+  store,
+  themes: ["Blue", "Pink", "Green", "Brown", "Red", "Grey"]
+});
+```
+
+As with any standard Vue.js application, remember to include the _**store**_ in your **app** Vue object:
+
+```js 
+new Vue({
+  el: "#app",
+  store,
+  render: h => h(App)
+});
+```
