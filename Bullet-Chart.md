@@ -112,7 +112,6 @@ Type: _Boolean_
 
 Used to vizualize live stock, default false.
 
--- **Currently no obvious fucntion** --
 
 ##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#sections)
 
