@@ -30,7 +30,7 @@ $ npm run serve
 
 ## Installation
 
-  Install the following **npm** packages to get started:
+  If you want to include JSCatalyst into an existing **Vue.js** project install the following **npm** packages in your project:
    
   ```bash
     npm install --save jscatayst
@@ -39,6 +39,20 @@ $ npm run serve
   ```
 --
 ## Store.js
+
+>  If you already have a Vuex Store in your project, skip this section and see the [Main.js](https://github.com/EikosPartners/jscatalyst/wiki/Getting-Started#mainjs) section. 
+
+Create a _store.js_ file at the top level of the _src/_ directory. Include the following code in _store.js_
+
+```js
+import Vuex from "vuex";
+import Vue from "vue";
+
+Vue.use(Vuex);
+
+export const store = new Vuex.Store({});
+```
+This instantiates a store to manage state within your project. This is essential to using JSCatalyst as some components require access to store to communicate with other JSCatalyst elements. The store will be an essential part of the [Main.js](https://github.com/EikosPartners/jscatalyst/wiki/Getting-Started#mainjs) section of this guide. 
 
 
 --
