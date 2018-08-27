@@ -5,7 +5,7 @@
 - [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#sample)
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#datamodel)
-   - [keys](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#keys)
+   - [keys](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#datamodel-object-keys)
 ### Sample
 
 ```html
@@ -39,11 +39,11 @@ export default{
 
 ### Properties
 
-#### _`dataModel`_
+#### _**dataModel**_
 
 Type: _Array_
 
-The `dataModel` property of the `D3BubbleChart` takes the form of an array of objects and is empty by default.
+The _dataModel_ property of the **D3BubbleChart** takes the form of an array of objects and is empty by default.
 
 ```html
 <bubble-chart :dataModel="[{}, {}]"/>
@@ -60,7 +60,7 @@ bubbleChartData = [
 ];
 ```
 
-##### Keys
+#### _**dataModel**_ Object Keys
 
 - `x`
 
