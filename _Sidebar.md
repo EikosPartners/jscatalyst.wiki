@@ -6,3 +6,4 @@
    - [Main.js](https://github.com/EikosPartners/jscatalyst/wiki/Getting-Started#mainjs)
 
 - [D3 Chart Documentation](https://github.com/EikosPartners/jscatalyst/wiki/D3-Chart-Documentation)
+   - [Universal Chart Properties](https://github.com/EikosPartners/jscatalyst/wiki/D3-Chart_Documentation#universal-chart-properties)
