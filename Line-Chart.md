@@ -6,7 +6,7 @@
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#datamodel)
       - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#datamodel-object-keys)
-   - [alertText](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#alertext)
+   - [alertText](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#alerttext)
    - [dateFormat](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart#dateformat)
 
 
