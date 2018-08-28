@@ -6,9 +6,7 @@
 - [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#sample)
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#datamodel)
-      - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#datamodel-object-keys)
-   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#xaxislabel)
-   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Histogram#yaxislabel)
+  
 
 
 ### Sample
