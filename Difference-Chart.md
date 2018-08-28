@@ -99,3 +99,5 @@ String representing the expected format of the _`date`_ key in the `dataModel`. 
 Type: _Array_
 
 The _keys_ property takes an array of strings. Its indicated function is to allow the developer the ability to overwrite the "actual" and "expected" keys in the _dataModel_. However this appears to be broken.
+
+##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#sections)
