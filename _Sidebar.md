@@ -13,7 +13,7 @@
    - [Box Plot](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot)
    - [Dendrogram](https://github.com/EikosPartners/jscatalyst/wiki/Dendrogram)
    - [Difference Chart](https://github.com/EikosPartners/jscatalyst/wiki/Difference-Chart)
-   - [Force Graph](https://github.com/EikosPartners/jscatalyst/wiki/Force-Graph)
+   - [Force Directed Graph](https://github.com/EikosPartners/jscatalyst/wiki/Force-Graph)
    - [Gantt Chart](https://github.com/EikosPartners/jscatalyst/wiki/Gantt-Chart)
    - [Heat Map](https://github.com/EikosPartners/jscatalyst/wiki/Heat-Map)
 
