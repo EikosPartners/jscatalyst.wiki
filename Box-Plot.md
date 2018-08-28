@@ -81,13 +81,13 @@ boxPlotData = [
 ];
 ```
 
-#### _**metric**_ (Broken)
+#### _**metric**_
 
 Type: _String_
 
 The label of the X-axis. Default: "Year"
 
-#### _**ylabel**_ (Broken)
+#### _**ylabel**_
 
 Type: _String_
 
