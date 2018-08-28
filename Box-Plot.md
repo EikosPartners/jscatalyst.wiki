@@ -1,5 +1,13 @@
 
-## **D3BoxPlot**
+# **D3BoxPlot**
+
+## Sections
+
+- [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#sample)
+- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#properties)
+   - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#datamodel)
+   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#metric)
+   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#ylabel)
 
 ### Sample
 
@@ -86,4 +94,4 @@ Type: _String_
 The label of the Y-axis. Default: "Revenue in $"
 
 
-##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#properties)
+##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#sections)
