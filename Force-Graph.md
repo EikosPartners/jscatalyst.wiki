@@ -1,5 +1,8 @@
 # Force Directed Graph
 
+> Note: The _Force Directed Graph_ exports as _`D3ForceGraph`_.
+
+
 ## Sections
 
 - [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Force-Graph#sample)
