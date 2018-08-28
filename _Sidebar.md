@@ -17,7 +17,7 @@
    - [Gantt Chart](https://github.com/EikosPartners/jscatalyst/wiki/Gantt-Chart)
    - [Heat Map](https://github.com/EikosPartners/jscatalyst/wiki/Heat-Map)
    - [Histogram](https://github.com/EikosPartners/jscatalyst/wiki/Histogram)
-   - [Line Chart](https://github.com/EikosPartners/jscatalyst/wiki/Line Chart)
+   - [Line Chart](https://github.com/EikosPartners/jscatalyst/wiki/Line-Chart)
 
 
 
