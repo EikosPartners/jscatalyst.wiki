@@ -3,11 +3,11 @@
 
 ## Sections
 
-- [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#sample)
-- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#properties)
-   - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#datamodel)
-   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#metric)
-   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart#ylabel)
+- [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot#sample)
+- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot#properties)
+   - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot#datamodel)
+   - [metric](https://github.com/EikosPartners/jscatalyst/wiki/Box-plot#metric)
+   - [yLabel](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot#ylabel)
 
 ### Sample
 
@@ -94,4 +94,4 @@ Type: _String_
 The label of the Y-axis. Default: "Revenue in $"
 
 
-##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Box-Chart#sections)
+##### [<--- Back to Top](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot#sections)
