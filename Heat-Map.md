@@ -10,7 +10,7 @@
    - [alertText](https://github.com/EikosPartners/jscatalyst/wiki/Heat-Map#alerttext)
 
 
-Note: Heat map will not render without access to ThemePlugin from jscatalyst and the store. ( See [setup](#setup) above)
+>Note: Heat map will not render without access to ThemePlugin from jscatalyst and the store. ( See [setup](#setup) above)
 
 ### Sample
 
