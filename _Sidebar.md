@@ -11,6 +11,10 @@
    - [Bubble Chart](https://github.com/EikosPartners/jscatalyst/wiki/Bubble-Chart)
    - [Bullet Chart](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart)
    - [Box Plot](https://github.com/EikosPartners/jscatalyst/wiki/Box-Plot)
+   - [Difference Chart](https://github.com/EikosPartners/jscatalyst/wiki/Difference-Chart)
+   - [Force Graph](https://github.com/EikosPartners/jscatalyst/wiki/Force-Graph)
+   - [Gantt Chart](https://github.com/EikosPartners/jscatalyst/wiki/Gantt-Chart)
+   - [Heat Map](https://github.com/EikosPartners/jscatalyst/wiki/Heat-Map)
 
 
 
