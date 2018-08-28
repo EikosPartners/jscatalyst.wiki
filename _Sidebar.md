@@ -16,7 +16,7 @@
    - [Force Directed Graph](https://github.com/EikosPartners/jscatalyst/wiki/Force-Graph)
    - [Gantt Chart](https://github.com/EikosPartners/jscatalyst/wiki/Gantt-Chart)
    - [Heat Map](https://github.com/EikosPartners/jscatalyst/wiki/Heat-Map)
-
+   - [Histogram](https://github.com/EikosPartners/jscatalyst/wiki/Histogram)
 
 
 
