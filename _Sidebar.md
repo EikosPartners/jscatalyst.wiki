@@ -24,6 +24,8 @@
    - [Punch Card](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card)
    - [Scatter Plot](https://github.com/EikosPartners/jscatalyst/wiki/Scatter-Plot)
    - [Stacked Bar Chart](https://github.com/EikosPartners/jscatalyst/wiki/Stacked-Bar-Chart)
+   - [Stream Graph](https://github.com/EikosPartners/jscatalyst/wiki/Stream-Graph)
+   - [Sunburst](https://github.com/EikosPartners/jscatalyst/wiki/Sunburst)
 
 
 
