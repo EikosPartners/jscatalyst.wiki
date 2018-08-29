@@ -2,12 +2,10 @@
 
 ## Sections
 
-- [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#sample)
-- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#properties)
-   - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#datamodel)
-      - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#datamodel-object-keys)
-   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#xaxislabel)
-   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Bullet-Chart#yaxislabel)
+- [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card#sample)
+- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card#properties)
+   - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card#datamodel)
+      - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card#datamodel-object-keys)
 
 
 ### Sample
