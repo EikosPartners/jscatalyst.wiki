@@ -15,7 +15,7 @@
 ```html
 <template>
   <div>
-    <sunburst :dataModel="sunburstData"/>
+    <suburst :dataModel="sunburstData"/>
   </div>
 </template>
 
