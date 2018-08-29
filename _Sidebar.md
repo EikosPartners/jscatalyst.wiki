@@ -21,6 +21,7 @@
    - [Zoomable Line Chart](https://github.com/EikosPartners/jscatalyst/wiki/Zoomable-Line-Chart)
    - [Line Plot](https://github.com/EikosPartners/jscatalyst/wiki/Line-Plot)
    - [Pie Chart](https://github.com/EikosPartners/jscatalyst/wiki/Pie-Chart)
+   - [Punch Card](https://github.com/EikosPartners/jscatalyst/wiki/Punch-Card)
 
 
 
