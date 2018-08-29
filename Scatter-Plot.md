@@ -4,7 +4,7 @@
 
 
 - [Sample](https://github.com/EikosPartners/jscatalyst/wiki/Scatter-Plot#sample)
-- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Scatter Plot#properties)
+- [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Scatter-Plot#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Scatter-Plot#datamodel)
       - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Scatter-Plot#datamodel-object-keys)
    
