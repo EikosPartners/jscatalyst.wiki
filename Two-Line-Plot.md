@@ -190,7 +190,7 @@ Line 2 label
 
 Type: _String_
 
-Set the format of the _`date`_ key according to valid D3 Date formats.
+Set the format of the _date_ key according to valid D3 Date formats.
 
 Default: `"YYYY-MM-DD"`
 
