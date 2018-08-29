@@ -26,6 +26,7 @@
    - [Stacked Bar Chart](https://github.com/EikosPartners/jscatalyst/wiki/Stacked-Bar-Chart)
    - [Stream Graph](https://github.com/EikosPartners/jscatalyst/wiki/Stream-Graph)
    - [Sunburst](https://github.com/EikosPartners/jscatalyst/wiki/Sunburst)
+   - [Two Line Plot](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot)
 
 
 
