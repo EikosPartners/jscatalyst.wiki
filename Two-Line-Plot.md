@@ -7,8 +7,9 @@
 - [Properties](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#properties)
    - [dataModel](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#datamodel)
       - [Object Keys](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#datamodel-object-keys)
-   - [xaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#xaxislabel)
-   - [yaxisLabel](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#yaxislabel)
+   - [metric](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#metric)
+   - [metric2](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#metric2)
+   - [dateFormat](https://github.com/EikosPartners/jscatalyst/wiki/Two-Line-Plot#dateformat)
 
 
 ### Sample
